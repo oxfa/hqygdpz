@@ -7,15 +7,15 @@
       "domain_suffix": [
         ".blzprofile.akamaized.net",
         ".battle.net",
-        ".duck.ai",
-        ".blizzard.com",
-        ".blz-contentstack-assets.akamaized.net",
-        ".blz-contentstack-images.akamaized.net",
-        ".debian.org",
         ".booksdl.lc",
-        ".libgen.li",
         ".d9qcypg7o58bv.cloudfront.net",
-        ".momot.rs"
+        ".blizzard.com",
+        ".duck.ai",
+        ".momot.rs",
+        ".libgen.li",
+        ".blz-contentstack-images.akamaized.net",
+        ".blz-contentstack-assets.akamaized.net",
+        ".debian.org"
       ]
     }
   ],
