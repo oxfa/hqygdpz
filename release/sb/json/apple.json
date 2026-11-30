@@ -2,34 +2,34 @@
   "rules": [
     {
       "domain_suffix": [
+        ".apzones.com",
+        ".cdn-apple.com",
+        ".itunes.com",
+        ".applemusic.com",
+        ".apple-cloudkit.com",
+        ".aaplimg.com",
+        ".apple-mapkit.com",
+        ".apple.com.cn",
+        ".mac.com",
+        ".icloud-content.com",
+        ".axm-usercontent-apple.com",
         ".apple",
         ".apple.cn",
-        ".apple-cloudkit.com",
-        ".icloud.com",
-        ".apple-livephotoskit.com",
-        ".apple-mapkit.com",
-        ".apple-dns.net",
         ".me.com",
-        ".axm-usercontent-apple.com",
-        ".aaplimg.com",
         ".vertexsmb.com",
-        ".cdn-apple.com",
-        ".apple.com.cn",
+        ".apple-dns.net",
+        ".apple-livephotoskit.com",
         ".appleschoolcontent.com",
-        ".apple.com",
-        ".icloud-content.com",
-        ".apzones.com",
-        ".itunes.com",
         ".mzstatic.com",
-        ".applemusic.com",
-        ".mac.com",
-        ".icloud.com.cn"
+        ".apple.com",
+        ".icloud.com.cn",
+        ".icloud.com"
       ],
       "ip_cidr": [
-        "17.0.0.0/8",
-        "2403:300::/32",
+        "2a01:b740::/32",
         "2620:149::/32",
-        "2a01:b740::/32"
+        "17.0.0.0/8",
+        "2403:300::/32"
       ]
     }
   ],
