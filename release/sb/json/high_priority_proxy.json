@@ -6,16 +6,16 @@
       ],
       "domain_suffix": [
         ".ipqualityscore.com",
-        ".debian.org",
+        ".blzprofile.akamaized.net",
+        ".libgen.li",
         ".booksdl.lc",
         ".battle.net",
-        ".blizzard.com",
-        ".blzprofile.akamaized.net",
         ".blz-contentstack-assets.akamaized.net",
         ".blz-contentstack-images.akamaized.net",
-        ".libgen.li",
+        ".d9qcypg7o58bv.cloudfront.net",
+        ".debian.org",
         ".momot.rs",
-        ".d9qcypg7o58bv.cloudfront.net"
+        ".blizzard.com"
       ]
     }
   ],
