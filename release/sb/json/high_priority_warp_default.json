@@ -2,15 +2,15 @@
   "rules": [
     {
       "domain_suffix": [
-        ".redditmedia.com",
-        ".reddit.com",
         ".redditmail.com",
+        ".reddit.com",
         ".redd.it",
-        ".reddituploads.com.cdn-cf.behance.net",
         ".redditstatic.com",
-        ".reddituploads.com",
+        ".reddituploads.com.cdn-cf.behance.net",
         ".reddituploads.com.cdn-cf.dropbox.com",
-        ".steamdb.info"
+        ".steamdb.info",
+        ".reddituploads.com",
+        ".redditmedia.com"
       ]
     }
   ],
