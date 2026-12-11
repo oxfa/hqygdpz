@@ -6,16 +6,16 @@
       ],
       "domain_suffix": [
         ".blz-contentstack-images.akamaized.net",
-        ".momot.rs",
-        ".blizzard.com",
-        ".d9qcypg7o58bv.cloudfront.net",
+        ".libgen.li",
         ".debian.org",
-        ".booksdl.lc",
-        ".duck.ai",
         ".blz-contentstack-assets.akamaized.net",
-        ".blzprofile.akamaized.net",
+        ".duck.ai",
         ".battle.net",
-        ".libgen.li"
+        ".blizzard.com",
+        ".booksdl.lc",
+        ".blzprofile.akamaized.net",
+        ".d9qcypg7o58bv.cloudfront.net",
+        ".momot.rs"
       ]
     }
   ],
