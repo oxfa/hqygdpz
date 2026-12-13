@@ -6,18 +6,18 @@
         "fp-us-tmobile.rcs.telephony.goog"
       ],
       "domain_suffix": [
-        ".mcc316.pub.3gppnetwork.org",
-        ".tmobile.com",
-        ".mcc315.pub.3gppnetwork.org",
-        ".t-esim.us",
-        ".t-mobile.com",
-        ".mcc312.pub.3gppnetwork.org",
-        ".mcc311.pub.3gppnetwork.org",
+        ".mcc314.pub.3gppnetwork.org",
         ".voicestream.net",
+        ".mcc316.pub.3gppnetwork.org",
+        ".mcc313.pub.3gppnetwork.org",
+        ".mcc312.pub.3gppnetwork.org",
+        ".t-mobile.com",
         ".t-mobile.net",
         ".mcc310.pub.3gppnetwork.org",
-        ".mcc314.pub.3gppnetwork.org",
-        ".mcc313.pub.3gppnetwork.org"
+        ".t-esim.us",
+        ".mcc311.pub.3gppnetwork.org",
+        ".tmobile.com",
+        ".mcc315.pub.3gppnetwork.org"
       ]
     }
   ],
