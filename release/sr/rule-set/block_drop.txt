@@ -87,7 +87,6 @@ IP-CIDR,103.148.42.0/24,no-resolve
 IP-CIDR,103.155.236.0/24,no-resolve
 IP-CIDR,103.155.92.0/23,no-resolve
 IP-CIDR,103.157.75.0/24,no-resolve
-IP-CIDR,103.163.50.0/23,no-resolve
 IP-CIDR,103.171.236.0/23,no-resolve
 IP-CIDR,103.171.86.0/24,no-resolve
 IP-CIDR,103.173.40.0/24,no-resolve
@@ -283,7 +282,6 @@ IP-CIDR,137.59.232.0/22,no-resolve
 IP-CIDR,137.59.60.0/22,no-resolve
 IP-CIDR,137.72.0.0/16,no-resolve
 IP-CIDR,138.125.0.0/16,no-resolve
-IP-CIDR,138.185.116.0/22,no-resolve
 IP-CIDR,138.219.172.0/22,no-resolve
 IP-CIDR,138.226.236.0/23,no-resolve
 IP-CIDR,138.241.0.0/16,no-resolve
