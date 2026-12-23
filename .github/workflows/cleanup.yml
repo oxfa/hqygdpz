@@ -26,9 +26,9 @@ jobs:
 
           workflows=$(gh api --paginate "repos/${GH_REPO}/actions/workflows" \
             -H "X-GitHub-Api-Version: ${api_version}" \
-            --jq '.workflows[] | select(.name == "CodeQL" or .name == "Dependabot Updates" or .name == "Generate Configuraion File") | [.id, .name] | @tsv')
+            --jq '.workflows[] | select(.name == "CodeQL" or .name == "Dependabot Updates" or .name == "Generate Configuraion File" or .name == "Cleanup") | [.id, .name] | @tsv')
 
-          for expected in "CodeQL" "Dependabot Updates" "Generate Configuraion File"; do
+          for expected in "CodeQL" "Dependabot Updates" "Generate Configuraion File" "Cleanup"; do
             if ! cut -f2 <<< "$workflows" | grep -Fxq "$expected"; then
               echo "::error::Could not find the '$expected' workflow."
               exit 1
@@ -37,12 +37,18 @@ jobs:
 
           while IFS=$'\t' read -r workflow_id workflow_name; do
             echo "::group::Cleaning runs for ${workflow_name}"
+            keep_count=2
+            if [[ "$workflow_name" == "Cleanup" ]]; then
+              # The current, in-progress run counts as one of the two to retain.
+              keep_count=1
+            fi
+
             run_ids=$(gh api --method GET --paginate "repos/${GH_REPO}/actions/workflows/${workflow_id}/runs" \
               -F per_page=100 \
               -F status=completed \
               -H "X-GitHub-Api-Version: ${api_version}" \
               --jq '.workflow_runs[] | {id, created_at}' \
-              | jq -s 'sort_by(.created_at) | reverse | .[2:] | .[].id')
+              | jq -s --argjson keep "$keep_count" 'sort_by(.created_at) | reverse | .[$keep:] | .[].id')
 
             while IFS= read -r run_id; do
               [[ -n "$run_id" ]] || continue
