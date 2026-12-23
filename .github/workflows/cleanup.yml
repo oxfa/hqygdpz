@@ -4,9 +4,15 @@ on:
   workflow_run:
     workflows:
       - Generate Configuraion File
+      - Dependabot Updates
+      - CodeQL
     types:
       - completed
   workflow_dispatch:
+
+concurrency:
+  group: cleanup-history
+  queue: max
 
 permissions:
   actions: write
@@ -43,12 +49,15 @@ jobs:
               keep_count=1
             fi
 
-            run_ids=$(gh api --method GET --paginate "repos/${GH_REPO}/actions/workflows/${workflow_id}/runs" \
+            completed_runs=$(gh api --method GET --paginate "repos/${GH_REPO}/actions/workflows/${workflow_id}/runs" \
               -F per_page=100 \
               -F status=completed \
               -H "X-GitHub-Api-Version: ${api_version}" \
-              --jq '.workflow_runs[] | {id, created_at}' \
-              | jq -s --argjson keep "$keep_count" 'sort_by(.created_at) | reverse | .[$keep:] | .[].id')
+              --jq '.workflow_runs[] | {id, created_at}')
+            completed_count=$(jq -s 'length' <<< "$completed_runs")
+            echo "Found ${completed_count} completed runs; keeping ${keep_count}."
+            run_ids=$(jq -s --argjson keep "$keep_count" \
+              'sort_by(.created_at) | reverse | .[$keep:] | .[].id' <<< "$completed_runs")
 
             while IFS= read -r run_id; do
               [[ -n "$run_id" ]] || continue
