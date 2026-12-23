@@ -1,0 +1,70 @@
+name: Cleanup old workflow runs and CodeQL caches
+
+on:
+  workflow_run:
+    workflows:
+      - Generate Configuraion File
+    types:
+      - completed
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Keep the two most recent runs for each workflow
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          workflows=$(gh api --paginate "repos/${GH_REPO}/actions/workflows" \
+            --jq '.workflows[] | select(.name == "CodeQL" or .name == "Dependabot Updates" or .name == "Generate Configuraion File") | [.id, .name] | @tsv')
+
+          for expected in "CodeQL" "Dependabot Updates" "Generate Configuraion File"; do
+            if ! cut -f2 <<< "$workflows" | grep -Fxq "$expected"; then
+              echo "::error::Could not find the '$expected' workflow."
+              exit 1
+            fi
+          done
+
+          while IFS=$'\t' read -r workflow_id workflow_name; do
+            echo "::group::Cleaning runs for ${workflow_name}"
+            run_ids=$(gh api --paginate "repos/${GH_REPO}/actions/workflows/${workflow_id}/runs" \
+              -f per_page=100 \
+              --jq '.workflow_runs[] | {id, created_at, status}' \
+              | jq -s 'sort_by(.created_at) | reverse | .[2:] | map(select(.status == "completed") | .id) | .[]')
+
+            while IFS= read -r run_id; do
+              [[ -n "$run_id" ]] || continue
+              echo "Deleting old run ${run_id}"
+              gh api --method DELETE "repos/${GH_REPO}/actions/runs/${run_id}"
+            done <<< "$run_ids"
+            echo "::endgroup::"
+          done <<< "$workflows"
+
+      - name: Keep the two most recently accessed CodeQL overlay caches
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          cache_prefix="codeql-overlay-base-database-2-d953d79b74456ce0-python-"
+          cache_ids=$(gh api --paginate "repos/${GH_REPO}/actions/caches" \
+            -f "key=${cache_prefix}" \
+            -f per_page=100 \
+            --jq '.actions_caches[] | {id, created_at, last_accessed_at}' \
+            | jq -s 'sort_by(.last_accessed_at // .created_at) | reverse | .[2:] | .[].id')
+
+          while IFS= read -r cache_id; do
+            [[ -n "$cache_id" ]] || continue
+            echo "Deleting old CodeQL overlay cache ${cache_id}"
+            gh api --method DELETE "repos/${GH_REPO}/actions/caches/${cache_id}"
+          done <<< "$cache_ids"
