@@ -25,7 +25,6 @@ DOMAIN-SUFFIX,jpush.cn
 DOMAIN-SUFFIX,jpush.io
 DOMAIN-SUFFIX,mars.jd.com
 DOMAIN-SUFFIX,mazu.m.qq.com
-DOMAIN-SUFFIX,mum.alibabachengdun.com
 DOMAIN-SUFFIX,px.ucweb.com
 DOMAIN-SUFFIX,reke.at.sohu.com
 DOMAIN-SUFFIX,trace.qq.com
@@ -64,7 +63,6 @@ IP-CIDR,102.220.160.0/22,no-resolve
 IP-CIDR,103.1.43.0/24,no-resolve
 IP-CIDR,103.100.156.0/22,no-resolve
 IP-CIDR,103.101.85.0/24,no-resolve
-IP-CIDR,103.102.236.0/22,no-resolve
 IP-CIDR,103.104.0.0/21,no-resolve
 IP-CIDR,103.106.160.0/22,no-resolve
 IP-CIDR,103.107.20.0/22,no-resolve
@@ -78,6 +76,7 @@ IP-CIDR,103.115.56.0/22,no-resolve
 IP-CIDR,103.118.196.0/22,no-resolve
 IP-CIDR,103.118.241.0/24,no-resolve
 IP-CIDR,103.118.244.0/22,no-resolve
+IP-CIDR,103.119.0.0/22,no-resolve
 IP-CIDR,103.12.220.0/22,no-resolve
 IP-CIDR,103.122.223.0/24,no-resolve
 IP-CIDR,103.13.140.0/22,no-resolve
@@ -120,6 +119,7 @@ IP-CIDR,103.228.60.0/22,no-resolve
 IP-CIDR,103.229.124.0/22,no-resolve
 IP-CIDR,103.23.12.0/22,no-resolve
 IP-CIDR,103.230.24.0/22,no-resolve
+IP-CIDR,103.231.12.0/22,no-resolve
 IP-CIDR,103.232.200.0/22,no-resolve
 IP-CIDR,103.236.32.0/22,no-resolve
 IP-CIDR,103.237.86.0/23,no-resolve
@@ -697,7 +697,6 @@ IP-CIDR,194.41.60.0/23,no-resolve
 IP-CIDR,194.60.248.0/24,no-resolve
 IP-CIDR,194.62.244.0/22,no-resolve
 IP-CIDR,194.85.250.0/24,no-resolve
-IP-CIDR,195.133.16.0/24,no-resolve
 IP-CIDR,195.162.249.0/24,no-resolve
 IP-CIDR,195.162.250.0/23,no-resolve
 IP-CIDR,195.162.252.0/24,no-resolve
@@ -909,6 +908,8 @@ IP-CIDR,199.84.64.0/19,no-resolve
 IP-CIDR,199.88.251.0/24,no-resolve
 IP-CIDR,199.89.16.0/20,no-resolve
 IP-CIDR,199.89.198.0/24,no-resolve
+IP-CIDR,2.26.75.0/24,no-resolve
+IP-CIDR,2.27.5.0/24,no-resolve
 IP-CIDR,2.27.62.0/24,no-resolve
 IP-CIDR,2.56.192.0/22,no-resolve
 IP-CIDR,2.57.122.0/24,no-resolve
@@ -1378,6 +1379,7 @@ IP-CIDR,31.56.52.0/23,no-resolve
 IP-CIDR,31.56.54.0/24,no-resolve
 IP-CIDR,31.57.184.0/23,no-resolve
 IP-CIDR,31.59.163.0/24,no-resolve
+IP-CIDR,31.76.32.0/24,no-resolve
 IP-CIDR,36.0.128.0/17,no-resolve
 IP-CIDR,36.0.8.0/21,no-resolve
 IP-CIDR,36.116.0.0/16,no-resolve
@@ -1434,7 +1436,6 @@ IP-CIDR,45.129.187.0/24,no-resolve
 IP-CIDR,45.13.213.0/24,no-resolve
 IP-CIDR,45.13.37.0/24,no-resolve
 IP-CIDR,45.13.44.0/22,no-resolve
-IP-CIDR,45.133.246.0/24,no-resolve
 IP-CIDR,45.133.73.0/24,no-resolve
 IP-CIDR,45.135.193.0/24,no-resolve
 IP-CIDR,45.135.194.0/24,no-resolve
