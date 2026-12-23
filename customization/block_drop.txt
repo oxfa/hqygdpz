@@ -4,7 +4,7 @@
 DOMAIN-SUFFIX,px.ucweb.com
 DOMAIN-SUFFIX,applog-perf.uc.cn
 DOMAIN-SUFFIX,adashbc.ut.taobao.com
-## DOMAIN-SUFFIX,mum.alibabachengdun.com
+DOMAIN-SUFFIX,mum.alibabachengdun.com
 ## apple
 DOMAIN-SUFFIX,iadsdk.apple.com
 ## bilibili
