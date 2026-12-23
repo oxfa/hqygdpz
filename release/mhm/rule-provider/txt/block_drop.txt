@@ -25,6 +25,7 @@ DOMAIN-SUFFIX,jpush.cn
 DOMAIN-SUFFIX,jpush.io
 DOMAIN-SUFFIX,mars.jd.com
 DOMAIN-SUFFIX,mazu.m.qq.com
+DOMAIN-SUFFIX,mum.alibabachengdun.com
 DOMAIN-SUFFIX,px.ucweb.com
 DOMAIN-SUFFIX,reke.at.sohu.com
 DOMAIN-SUFFIX,trace.qq.com
