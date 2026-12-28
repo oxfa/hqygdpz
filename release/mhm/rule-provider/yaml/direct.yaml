@@ -8309,6 +8309,7 @@ payload:
   - DOMAIN-SUFFIX,appshike.com
   - DOMAIN-SUFFIX,appshop.cc
   - DOMAIN-SUFFIX,appsimg.com
+  - DOMAIN-SUFFIX,appsina.com
   - DOMAIN-SUFFIX,appstorehuan.com
   - DOMAIN-SUFFIX,apptaxi.net
   - DOMAIN-SUFFIX,appubang.com
@@ -28035,6 +28036,7 @@ payload:
   - DOMAIN-SUFFIX,geneway-bio.com
   - DOMAIN-SUFFIX,genfleet.com
   - DOMAIN-SUFFIX,gengchuangz.com
+  - DOMAIN-SUFFIX,gengdd.com
   - DOMAIN-SUFFIX,gengduzhiku.com
   - DOMAIN-SUFFIX,genghai.com
   - DOMAIN-SUFFIX,gengleyuan.com
@@ -31965,6 +31967,7 @@ payload:
   - DOMAIN-SUFFIX,gzjtjy.com
   - DOMAIN-SUFFIX,gzjtxh.com
   - DOMAIN-SUFFIX,gzjtxx.net
+  - DOMAIN-SUFFIX,gzjtzy.net
   - DOMAIN-SUFFIX,gzjunbo.net
   - DOMAIN-SUFFIX,gzjunyu.com
   - DOMAIN-SUFFIX,gzjuqi.com

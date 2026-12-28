@@ -5,17 +5,17 @@
         "nic.eu.org"
       ],
       "domain_suffix": [
-        ".booksdl.lc",
-        ".d9qcypg7o58bv.cloudfront.net",
-        ".blzprofile.akamaized.net",
-        ".blizzard.com",
-        ".blz-contentstack-images.akamaized.net",
-        ".libgen.li",
-        ".momot.rs",
         ".ipqualityscore.com",
-        ".battle.net",
+        ".debian.org",
+        ".momot.rs",
+        ".booksdl.lc",
+        ".blzprofile.akamaized.net",
         ".blz-contentstack-assets.akamaized.net",
-        ".debian.org"
+        ".blz-contentstack-images.akamaized.net",
+        ".battle.net",
+        ".d9qcypg7o58bv.cloudfront.net",
+        ".libgen.li",
+        ".blizzard.com"
       ]
     }
   ],
