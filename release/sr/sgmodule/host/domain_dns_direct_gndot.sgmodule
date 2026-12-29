@@ -79133,6 +79133,7 @@ stun.voipstunt.com = server:tls://223.5.5.5
 *.xmjchyxh.com = server:tls://223.5.5.5
 *.xmjiaruan.com = server:tls://223.5.5.5
 *.xmjj3d.com = server:tls://223.5.5.5
+*.xmjkbd.com = server:tls://223.5.5.5
 *.xmjsci.com = server:tls://223.5.5.5
 *.xmjslh.com = server:tls://223.5.5.5
 *.xmjzykj.com = server:tls://223.5.5.5
