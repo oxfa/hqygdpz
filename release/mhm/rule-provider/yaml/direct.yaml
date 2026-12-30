@@ -2151,7 +2151,6 @@ payload:
   - DOMAIN-SUFFIX,2handsmt.com
   - DOMAIN-SUFFIX,2haohr.com
   - DOMAIN-SUFFIX,2heng.xin
-  - DOMAIN-SUFFIX,2hu.net
   - DOMAIN-SUFFIX,2i1i.com
   - DOMAIN-SUFFIX,2ibook.com
   - DOMAIN-SUFFIX,2ic.cc
@@ -82704,6 +82703,7 @@ payload:
   - DOMAIN-SUFFIX,youwo.com
   - DOMAIN-SUFFIX,youwu.today
   - DOMAIN-SUFFIX,youwusc.com
+  - DOMAIN-SUFFIX,youxedu.com
   - DOMAIN-SUFFIX,youxi.com
   - DOMAIN-SUFFIX,youxi01.com
   - DOMAIN-SUFFIX,youxi567.com
@@ -83370,7 +83370,6 @@ payload:
   - DOMAIN-SUFFIX,yujiefs.com
   - DOMAIN-SUFFIX,yujingkj.com
   - DOMAIN-SUFFIX,yujiu.vip
-  - DOMAIN-SUFFIX,yujpa.com
   - DOMAIN-SUFFIX,yukeinfo.com
   - DOMAIN-SUFFIX,yukeweb.com
   - DOMAIN-SUFFIX,yukework.com
